@@ -73,7 +73,7 @@ A playable build is provided separately.
 
 You can play the game via the playable Windows build on itch.io:
 
-👉 https://itch.io/metalars1/2d-space-shooter
+https://metalars1.itch.io/spaceshooting
 
 ---
 
